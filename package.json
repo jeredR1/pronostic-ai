@@ -1,0 +1,12 @@
+{
+  "name": "pronostics-saas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Analyses IA gratuites des matchs de foot (5 grands championnats + Ligue des Champions)",
+  "scripts": {
+    "generate": "node scripts/generate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
